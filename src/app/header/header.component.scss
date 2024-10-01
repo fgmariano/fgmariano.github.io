@@ -1,0 +1,45 @@
+.nav-bar {
+    background-color: rgba(255,255,255,0);
+    margin: 0;
+    position: fixed;
+    width: 100%;
+    height: 60px;
+    z-index: 2;
+}
+.nav-bar.scrolled {
+  background-color: #000 !important;
+  transition: background-color 200ms linear;
+}
+.nav-bar p {
+    color: #FFF;
+    font: 30px 'Open Sans Condensed', sans-serif;
+    display: inline-block;
+    position: relative;
+    padding-left: 100px;
+    margin-top: 7px;
+}
+.nav-bar p a {
+    text-decoration: none;
+    color: #FFF;
+}
+.nav-bar p span {
+  font-weight: bold;
+}
+.nav-bar ul {
+    margin-top: 10px;
+    list-style: none;
+    text-align: right;
+    float: right;
+}
+.nav-bar ul li {
+    display: inline-block;
+    padding-right: 50px;
+}
+.nav-bar ul li a {
+    font: 24px 'Open Sans Condensed', sans-serif;
+    text-decoration: none;
+    color: #FFF;
+}
+.nav-bar ul li a:hover {
+    color: #C1C1C1;
+}

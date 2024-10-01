@@ -1,0 +1,45 @@
+.section-b {
+    font-family: 'Open Sans Condensed', sans-serif;
+    background-image: url(/altbg1.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    text-align: center;
+    padding-bottom: 30px;
+    position: relative;
+}
+.section-b:after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: block;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.section-b h1, .section-b div {
+    z-index: 1;
+}
+.section-b img {
+	border-radius: 50%;
+	height: 350px;
+	width: 350px;
+    float: left;
+    margin-left: 150px;
+}
+.section-b p {
+    color: #FFF;
+    font-size: 20px;
+    width: 50%;
+    float: left;
+    text-align: left;
+    padding-left: 50px;
+}

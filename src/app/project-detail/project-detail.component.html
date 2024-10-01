@@ -1,0 +1,15 @@
+<div class="col-md-4">
+    <div class="card mb-4">
+        <img class="card-img-top" [src]="project.image" alt="-">
+        <div class="card-body">
+            <p class="card-text">{{ project.description }}</p>
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                    <a href="{{ project.demoUrl }}" class="btn btn-sm btn-outline-secondary">View</a>
+                    <a href="{{ project.codeUrl }}" class="btn btn-sm btn-outline-secondary">Source code</a>
+                </div>
+                <small class="text-muted">{{ project.stack }}</small>
+            </div>
+        </div>
+    </div>
+</div>

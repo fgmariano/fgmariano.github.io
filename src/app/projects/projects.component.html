@@ -1,0 +1,12 @@
+<section id="projects">
+    <div class="section-a">
+        <h1 class="section-title">My projects</h1>
+        <!-- <div class="row">
+            
+        </div> -->
+        <app-project-detail
+            *ngFor="let project of projectList"
+            [project]="project"
+        ></app-project-detail>
+    </div>
+</section>

@@ -1,0 +1,25 @@
+.section-c {
+    font-family: 'Open Sans Condensed', sans-serif;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    text-align: center;
+    padding-bottom: 30px;
+}
+.section-c ul {
+    list-style-type: none;
+    float: center;
+    text-align: center;
+}
+.section-c a {
+    font-size: 22px;
+    color: #000;
+    text-decoration: none;
+}
+.section-c a:hover {
+    text-decoration: underline;
+}

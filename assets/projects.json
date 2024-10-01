@@ -1,0 +1,47 @@
+[
+    {
+        "id": 0,
+        "name": "Quotepage",
+        "description": "Basic homepage based on WhatColourIsIt and a few inspirational quotes.",
+        "demoUrl": "#",
+        "codeUrl": "https://github.com/fgmariano/fgmariano.github.io/tree/master/homepage",
+        "image": "/homepage.png",
+        "stack": "Javascript"
+    },
+    {
+        "id": 1,
+        "name": "Estimate download",
+        "description": "ETA calculador made with Java-Server Faces and primefaces.",
+        "demoUrl": "#",
+        "codeUrl": "https://github.com/fgmariano/download-eta",
+        "image": "/download.png",
+        "stack": "Javascript"
+    },
+    {
+        "id": 2,
+        "name": "HLTVParser",
+        "description": "Android app based on hltv.org to follow csgo events and matches.",
+        "demoUrl": "#",
+        "codeUrl": "https://github.com/fgmariano/hltvparser",
+        "image": "/hltvparser2.png",
+        "stack": "Android"
+    },
+    {
+        "id": 3,
+        "name": "IpsumThoughts",
+        "description": "Python script for generating and tweeting lorem ipsum quotes, daily.",
+        "demoUrl": "https://twitter.com/ipsumthoughts",
+        "codeUrl": "https://github.com/fgmariano/ipsumthoughts",
+        "image": "/lipsum.png",
+        "stack": "Python"
+    },
+    {
+        "id": 4,
+        "name": "Estimate download js",
+        "description": "Small ETA calculador written on javascript.",
+        "demoUrl": "#",
+        "codeUrl": "https://github.com/fgmariano/fgmariano.github.io/tree/master/calculadora",
+        "image": "/calc.png",
+        "stack": "Javascript"
+    }
+]
